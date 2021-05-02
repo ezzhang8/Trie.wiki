@@ -7,7 +7,7 @@ Server is currently at the domain: [https://trie.er1c.me/](https://trie.er1c.me/
 Returns JSON object of entire trie data structure, without formatting. 
 
 ### cURL
-`...`
+`curl https://trie.er1c.me/words/`
 
 ### CLI usage
 `trie-cli words get _--pp_`
@@ -22,7 +22,7 @@ Returns JSON object of entire trie data structure, without formatting.
 Adds word to the trie. Sends a 400 Bad Request if the word is already in the trie. Special characters except spaces will be stripped from the word and all letters will be made lowercase. 
 
 ### cURL 
-`...`
+`curl -X POST https://trie.er1c.me/words/{word}`
 
 ### CLI usage
 `trie-cli words add`
@@ -31,6 +31,7 @@ Adds word to the trie. Sends a 400 Bad Request if the word is already in the tri
 Deletes a word from the trie. Sends a 400 Bad Request if the word is already in the trie. 
 
 ### cURL
+`curl -X DELETE https://trie.er1c.me/words/{word}`
 
 ### CLI usage
 `trie-cli words delete`
@@ -39,6 +40,7 @@ Deletes a word from the trie. Sends a 400 Bad Request if the word is already in 
 Finds whether or not a word is in the trie.
 
 ### cURL
+`curl https://trie.er1c.me/find/{word}`
 
 ### CLI usage
 `trie-cli find`
@@ -52,6 +54,7 @@ Finds whether or not a word is in the trie.
 Returns up to maxResults amount of autocomplete suggestions for the specified prefix in an array.
 
 ### cURL
+`curl https://trie.er1c.me/autocomplete/{prefix}/{maxResults}`
 
 ### CLI usage
 `trie-cli auto --max=5`
