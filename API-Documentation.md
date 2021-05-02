@@ -10,7 +10,7 @@ Returns JSON object of entire trie data structure, without formatting.
 `curl https://trie.er1c.me/words/`
 
 ### CLI usage
-`trie-cli words get _--pp_`
+`trie-cli words get --pp`<br>
 --pp: add this flag to pretty print the JSON in the console as pure characters.
 
 ### Example response
