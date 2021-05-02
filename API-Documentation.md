@@ -47,7 +47,7 @@ Finds whether or not a word is in the trie.
 
 ### Example response
 ```javascript
-{"success:: true, "found": true}
+{"success: true, "found": true}
 ```
 
 ## GET /autocomplete/{prefix}/{maxResults}
